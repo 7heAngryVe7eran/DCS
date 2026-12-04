@@ -1,0 +1,11 @@
+{
+ "HB_F14_AIM-54": {
+  "reflMult": 1.0,
+  "reflAdd": 0.0,
+  "specMult": -1.2999999523162841797,
+  "specAdd": 1.0,
+  "specSelect": 1,
+  "albedoLevel": 0.028000000864267349243,
+  "albedoContrast": 1.0
+ }
+}
